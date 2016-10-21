@@ -1,0 +1,3 @@
+### Theme:
+A hitchhiker leaves his home on the East Coast to travel across the United States on a sort of “pilgrimage”..
+Themes include: self discovery, “starting over”, coming of age, the hero’s quest, soul searching, exploring a part of the United States of a bygone era which is struggling because of a fast moving modern world and a new interstate. Helping people.. Mystery, Suspense!, Comedy, A bit of esoteric nonsense.. Travel+roadtrip.. American Popculture, and other such nonsense/weirdness.. The 1950’s..
