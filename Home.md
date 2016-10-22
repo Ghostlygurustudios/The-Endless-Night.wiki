@@ -11,3 +11,4 @@
 + [Influences:](https://github.com/Ghostlygurustudios/The-Endless-Night/wiki/Influences)
 + [Locations:](https://github.com/Ghostlygurustudios/The-Endless-Night/wiki/Locations)
 + [Characters:](https://github.com/Ghostlygurustudios/The-Endless-Night/wiki/Characters)
++ [Feature Wishlist (old):](https://github.com/Ghostlygurustudios/The-Endless-Night/wiki/Feature Wishlist (old))
